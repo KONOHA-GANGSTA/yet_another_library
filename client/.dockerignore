@@ -1,0 +1,16 @@
+.git
+.gitignore
+README.md
+node_modules
+dist
+.env
+.env.local
+.env.production
+.env.development
+.idea
+.vscode
+*.log
+Dockerfile.dev
+.DS_Store
+Thumbs.db
+*.tsbuildinfo

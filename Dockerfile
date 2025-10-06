@@ -3,14 +3,11 @@ FROM python:3.11-slim
 WORKDIR /app
 
 COPY requirements.txt .
-
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY . .
-
-RUN useradd -m -r appuser && \
-    chown -R appuser /app
-USER appuser
+COPY app/ ./app/
+COPY run.py .
+COPY init-scripts/ ./init-scripts/
 
 EXPOSE 8000
 
